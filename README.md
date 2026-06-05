@@ -38,7 +38,5 @@ go run .
 ## Project Status
 
 Work in progress — planned features:
-- [ ] Auto-tick (snake moves on its own)
 - [ ] Game over on self-collision
 - [ ] Score display
-- [ ] Multiplayer over TCP
